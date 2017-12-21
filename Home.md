@@ -106,5 +106,47 @@ Welcome to the How-to-Clear-Your-Dream-Job-Interview wiki!
 * skipping the manual steps
 * not understanding the problem
 
+* experience:
+
+* open source
+* teach others
+* presentation
+* code camps
+* blogging
+
+* presentation:
+* submit for conference
+* at your current job
+* online webinars
+* youtube video tutorail
+
+* code camps:
+* free to attand
+* weekends
+* un-coference
+* community based
+* lots to local companies
+* lots to beginners
+
+* Blogging:
+* easy to get started
+* plenty of free or cheap hosting
+* develop wcriting and thinking skills
+* if you are consistent,you all gain a following
+
+* what type pf experince:
+* technology related to the job
+* leadership
+* mentoring
+* teaching or speaking
+* full stack technology
+* focus area:
+* web
+* mobile
+* backend
+* embedded system
+
 
 https://app.pluralsight.com/player?course=developer-job-interviews&author=john-sonmez&name=job-interview-m2-algorithm&clip=2&mode=live
+
+
