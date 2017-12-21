@@ -33,3 +33,5 @@ Welcome to the How-to-Clear-Your-Dream-Job-Interview wiki!
 * ->use math
 * ->simple at the core
 * ->Edge cases
+
+https://app.pluralsight.com/player?course=developer-job-interviews&author=john-sonmez&name=job-interview-m2-algorithm&clip=2&mode=live
