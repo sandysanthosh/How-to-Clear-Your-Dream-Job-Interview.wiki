@@ -146,6 +146,57 @@ Welcome to the How-to-Clear-Your-Dream-Job-Interview wiki!
 * backend
 * embedded system
 
+hiring manager what to know:
+
+personality
+
+aptitude
+
+experience
+
+1->go to potential
+
+probelm to be solve
+
+2->spell out your value
+
+explain how you offer value by solving these probelmm
+
+3->short term goal
+
+more value and moew skills
+
+hiring manager:
+
+what to ask hiring manager:
+connect with the interview
+culutre fits for you
+find out if you can help to solve the company challenge
+figure out what you next steps are
+
+
+connect
+culutue
+challenges
+close
+
+how did you come to work here
+what to you love most about working here
+who the most succesful recent hire and why?
+who didtnt succed as a new hire and why
+what is the biggest challenge ths year 
+how will i measure my performance so i knw i'm having a positive impact on this challenge
+what additional skills or experience do you wish i had that would make me a better fit for this job?
+what are the next steps in the process
+
+
+
+
+
+
+
+
+
 
 https://app.pluralsight.com/player?course=developer-job-interviews&author=john-sonmez&name=job-interview-m2-algorithm&clip=2&mode=live
 
