@@ -191,6 +191,12 @@ what are the next steps in the process
 
 
 
+current role
+backgorund 
+future abt company
+
+
+
 
 
 
